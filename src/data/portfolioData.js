@@ -1,4 +1,4 @@
-export const portfolioData = {
+﻿export const portfolioData = {
   personal: {
     name: "Roopesh BY",
     role: "Full Stack Developer",
